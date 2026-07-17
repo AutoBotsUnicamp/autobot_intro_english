@@ -31,12 +31,12 @@ Through a comparative analysis of SLAM algorithms, this project demonstrated tha
 
 The system is divided into two primary sub-projects. Please visit their respective repositories for detailed installation and usage instructions:
 
-### 1. 🧠 [autobot_controller](https://github.com/AutoBotsUnicamp/autobot_controller) (ESP32 Firmware)
+### 1. 🧠 [autobot_controller](https://github.com/AutoBotsUnicamp/autobot_controller_english) (ESP32 Firmware)
 The low-level embedded firmware, developed over the ESP-IDF framework using FreeRTOS.
 * **Hardware Control:** Manages real-time motor control and sensor telemetry.
 * **Network Bridge:** Hosts TCP/UDP servers to stream LiDAR data, IMU readings, and odometry over Wi-Fi, while receiving velocity commands.
 
-### 2. 🗺️ [autobot_ws](https://github.com/AutoBotsUnicamp/autobot_ws) (ROS 2 Workspace)
+### 2. 🗺️ [autobot_ws](https://github.com/AutoBotsUnicamp/autobot_ws_english) (ROS 2 Workspace)
 The high-level processing stack, designed for ROS 2 Jazzy on Ubuntu 24.04.
 * **Sensor Fusion:** Uses `robot_localization` (EKF) to fuse encoder odometry and IMU data.
 * **Mapping:** Utilizes `slam_toolbox` to generate 2D maps of the environment.
